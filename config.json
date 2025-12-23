@@ -1,0 +1,24 @@
+{
+  "database": {
+    "host": "localhost",
+    "database": "superset",
+    "user": "superset",
+    "password": "superset123",
+    "port": 5433
+  },
+  "odata": {
+    "username": "wim-rfc",
+    "password": "Initial@999@"
+  },
+  "urls": [
+    "https://gajahmada.wismilak.com/sap/opu/odata/sap/ZCDSV_SD_RMWEEKLY_SUM_AE_CDS/ZCDSV_SD_RMWEEKLY_SUM_AE(p_date=datetime'{DATE}',p_target_unit='BOX')/Set?$format=json",
+    "https://gajahmada.wismilak.com/sap/opu/odata/sap/ZCDSV_SD_RMWEEKLY_SUM_CDS/ZCDSV_SD_RMWEEKLY_SUM(p_date=datetime'{DATE}',p_target_unit='BOX')/Set?$format=json",
+    "https://gajahmada.wismilak.com/sap/opu/odata/sap/ZCDSV_ZPSDT003_CDS/ZCDSV_ZPSDT003?$format=json"
+  ],
+  "settings": {
+    "batch_size": 100,
+    "timeout": 60,
+    "max_retries": 3,
+    "skip_metadata": true
+  }
+}

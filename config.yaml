@@ -1,0 +1,19 @@
+database:
+  database: superset
+  host: localhost
+  password: superset123
+  port: 5433
+  username: superset
+odata:
+  base_url: https://gajahmada.wismilak.com/sap/opu/odata/sap
+  password: Pintudoraemon2025
+  username: W-USER37
+odata_services:
+- description: Sales Data - RM Weekly Summary AE
+  entity_set: ZCDSV_SD_RMWEEKLY_SUM_AE
+  name: SD_RMWEEKLY_SUM_AE
+  parameters:
+    p_date: datetime'2025-06-21T00:00:00'
+    p_target_unit: 'BOX'
+  service_url: ZCDSV_SD_RMWEEKLY_SUM_AE_CDS
+  table_name: odata_sd_rmweekly_sum_ae
